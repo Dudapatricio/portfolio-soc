@@ -1,13 +1,16 @@
-# Portfólio de Threat Intelligence (CTI)
+# Portfólio de SOC
 
-Estudos práticos de CTI feitos em laboratório, como parte da minha transição para SOC Analyst.
+Estudos práticos em Threat Intelligence e análise de incidentes, feitos em laboratório como parte da minha transição para SOC Analyst. Todos os dados vêm de ambientes simulados e fontes públicas.
 
 ## Conteúdo
 
-- `relatorio-cti-hash.md`: análise de um hash malicioso (VirusTotal e MalwareBazaar)
-- `diamond-model.png`: diagrama do Diamond Model de um incidente simulado
-- `regras-yara/`: regra YARA para detectar PowerShell com `-EncodedCommand`
+### Threat Intelligence (CTI)
+- [`relatorio-cti-hash.md`](relatorio-cti-hash.md): análise de um hash malicioso (VirusTotal e MalwareBazaar)
+- [`diamond-model.png`](diamond-model.png): diagrama do Diamond Model de um incidente simulado
+- [`regras-yara/`](regras-yara/): regra YARA para detectar PowerShell com `-EncodedCommand`
+
+### Análise de incidente (Splunk)
+- [`incidente-splunk/relatorio-incidente-wce.md`](incidente-splunk/relatorio-incidente-wce.md): investigação de um incidente simulado de roubo de credenciais (LSASS) com logs Sysmon no Splunk
 
 ## Ferramentas
-
-VirusTotal, MalwareBazaar, URLhaus, AlienVault OTX, AbuseIPDB, MITRE ATT&CK, YARA, draw.io
+Splunk, Sysmon, VirusTotal, MalwareBazaar, URLhaus, AlienVault OTX, AbuseIPDB, MITRE ATT&CK, YARA, CyberChef, draw.io
