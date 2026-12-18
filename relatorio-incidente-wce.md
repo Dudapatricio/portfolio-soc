@@ -32,6 +32,8 @@ Em 03/11/2020, entre 15:52:58 e 15:52:59 (UTC), a conta `ATTACKRANGE\Administrat
 | 15:52:58.632 a 15:52:59.244 | 37 threads remotas criadas dentro do `lsass.exe` | 8 |
 | 15:52:59.262 | Processo encerrado | 5 |
 
+![Linha do tempo por tipo de evento](05-linha-do-tempo.png)
+
 ## 4. Análise
 
 - O executável da pasta Temp tem nome de GUID, mas a linha de comando e os nomes `wce.exe`, `wceaux.dll` e `WCESERVICE` indicam o Windows Credential Editor.
@@ -44,6 +46,14 @@ Em 03/11/2020, entre 15:52:58 e 15:52:59 (UTC), a conta `ATTACKRANGE\Administrat
 - Os logs não mostram se as credenciais extraídas foram usadas ou exfiltradas.
 - O conteúdo de `wce-output.txt` não está disponível.
 - O log é um recorte do ambiente. Não há dados de rede nem de outros hosts.
+
+ ![Processos que acessam o LSASS](01-acessos-lsass.png)
+
+![Criação do processo](02-criacao-processo.png)
+
+![Threads remotas no LSASS](03-threads-remotas.png)
+
+![Arquivos criados e registro alterado](04-arquivos-registro.png)
 
 ## 5. Indicadores de comprometimento (IOCs)
 
